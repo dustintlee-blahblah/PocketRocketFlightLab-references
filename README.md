@@ -22,7 +22,9 @@ was added:
 Works of the U.S. government are not subject to copyright in the United States. Anything whose public release could
 not be confirmed from the document itself or its official source is left out, as are copyrighted sources
 (Hoerner's *Fluid-Dynamic Drag*, papers by Box, Bishop and Hunt, articles in *High Power Rocketry*, and others).
-Those are cited in the app's REFERENCES.md.
+So are reports by other governments (the UK Aeronautical Research Council's R&M 3465 and CP 921, a National
+Research Council of Canada launch report) and NACA RM L56K22, whose NTRS record could not be found. Those are cited
+in the app's REFERENCES.md.
 
 ## Aerodynamics: drag, lift and center of pressure
 
@@ -35,6 +37,31 @@ Those are cited in the app's REFERENCES.md.
 | [NACA-TN-4370](reports/NACA-TN-4370_Yohner-Hansen_1958_laminar-boundary-layer-similarity-solutions.pdf) | Yohner and Hansen, *Some numerical solutions of similarity equations for three-dimensional laminar incompressible boundary-layer flows*, 1958 | [NTRS 19930085287](https://ntrs.nasa.gov/citations/19930085287) |
 | [NASA-TM-84599](reports/NASA-TM-84599_Spearman_1983_wind-tunnels-sounding-rocket-aero.pdf) | Spearman, *The role of wind tunnels in predicting sounding rocket aerodynamics*, 1983 | [NTRS 19830009240](https://ntrs.nasa.gov/citations/19830009240) |
 | [NACA-TN-4197](reports/NACA-TN-4197_Martin_1958_flutter-missile-fins.pdf) | Martin, *Summary of flutter experiences as a guide to the preliminary design of lifting surfaces on missiles*, 1958 | [NTRS 19930085030](https://ntrs.nasa.gov/citations/19930085030) |
+| [NACA-TN-1319](reports/NACA-TN-1319_Harmon-Swanson_1947_wave-drag-arbitrary-sweep.pdf) | Harmon and Swanson, *Calculations of the supersonic wave drag of nonlifting wings with arbitrary sweepback and aspect ratio: wings swept behind the Mach lines*, 1947 | [NTRS 19930082053](https://ntrs.nasa.gov/citations/19930082053) |
+| [NACA-TN-1448](reports/NACA-TN-1448_Margolis_1947_wave-drag-swept-tapered-wings.pdf) | Margolis, *Supersonic wave drag of sweptback tapered wings at zero lift*, 1947 | [NTRS 19930082080](https://ntrs.nasa.gov/citations/19930082080) |
+| [NACA-TN-1449](reports/NACA-TN-1449_Harmon_1947_wave-drag-swept-rectangular-wings.pdf) | Harmon, *Theoretical supersonic wave drag of untapered sweptback and rectangular wings at zero lift*, 1947 | [NTRS 19930082081](https://ntrs.nasa.gov/citations/19930082081) |
+| [NACA-TN-1672](reports/NACA-TN-1672_Margolis_1948_wave-drag-swept-tapered-mach-lines-behind-max-thickness.pdf) | Margolis, *Supersonic wave drag of nonlifting sweptback tapered wings with Mach lines behind the line of maximum thickness*, 1948 | [NTRS 19930082302](https://ntrs.nasa.gov/citations/19930082302) |
+| [NACA-TN-1798](reports/NACA-TN-1798_Margolis_1949_thickness-sideslipping-delta-wing.pdf) | Margolis, *Effect of thickness on the lateral force and yawing moment of a sideslipping delta wing at supersonic speeds*, 1949 | [NTRS 19930082473](https://ntrs.nasa.gov/citations/19930082473) |
+| [NACA-TR-1386](reports/NACA-TR-1386_Perkins-Jorgensen-Sommer_1958_nose-shapes-fineness-3.pdf) | Perkins, Jorgensen and Sommer, *Investigation of the drag of various axially symmetric nose shapes of fineness ratio 3 for Mach numbers from 1.24 to 7.4*, 1958 | [NTRS 19930091022](https://ntrs.nasa.gov/citations/19930091022) |
+| [NACA-TN-2972](reports/NACA-TN-2972_Jack_1953_conical-boattail-wave-drag.pdf) | Jack, *Theoretical pressure distribution and wave drags for conical boattails*, 1953 | [NTRS 19930083638](https://ntrs.nasa.gov/citations/19930083638) |
+| [NACA-TN-4363](reports/NACA-TN-4363_Braslow-Knox_1958_roughness-critical-height.pdf) | Braslow and Knox, *Simplified method for determination of critical height of distributed roughness particles for boundary-layer transition at Mach numbers from 0 to 5*, 1958 | [NTRS 19930085292](https://ntrs.nasa.gov/citations/19930085292) |
+| [NASA-TN-D-7369](reports/NASA-TN-D-7369_Stallings-Lamb-Howell_1973_cylinders-in-laminar-boundary-layer.pdf) | Stallings, Lamb and Howell, *Drag characteristics of circular cylinders in a laminar boundary layer at supersonic free-stream velocities*, 1973 | [NTRS 19740003973](https://ntrs.nasa.gov/citations/19740003973) |
+| [NASA-CR-145924](reports/NASA-CR-145924_Polak-Werle_1975_supersonic-flow-over-protuberances.pdf) | Polak and Werle, *Numerical study of supersonic turbulent flow over small protuberances*, 1975 | [NTRS 19760006955](https://ntrs.nasa.gov/citations/19760006955) |
+
+## Base pressure, boattails and exhaust jets
+
+| File | Report | Source |
+| --- | --- | --- |
+| [NACA-RM-L53C02](reports/NACA-RM-L53C02_Love_1953_base-pressure-supersonic.pdf) | Love, *The base pressure at supersonic speeds on two-dimensional airfoils and bodies of revolution (with and without fins) having turbulent boundary layers*, 1953 | [NTRS 20030064135](https://ntrs.nasa.gov/citations/20030064135) |
+| [NACA-RM-L51F29](reports/NACA-RM-L51F29_Katz-Stoney_1951_base-pressure-parabolic-bodies.pdf) | Katz and Stoney, *Base pressures measured on several parabolic-arc bodies of revolution in free flight at Mach numbers from 0.8 to 1.4 and at large Reynolds numbers*, 1951 | [NTRS 19930086750](https://ntrs.nasa.gov/citations/19930086750) |
+| [NACA-RM-L53I01](reports/NACA-RM-L53I01_Stoney_1953_afterbody-shape-zero-lift-drag.pdf) | Stoney, *Some experimental effects of afterbody shape on the zero-lift drag of bodies for Mach numbers between 0.8 and 1.3*, 1953 | [NTRS 19930087913](https://ntrs.nasa.gov/citations/19930087913) |
+| [NACA-RM-L55F09a](reports/NACA-RM-L55F09a_Falanga_1955_jet-exhaust-boattail-drag.pdf) | Falanga, *A free-flight investigation of the effects of simulated sonic turbojet exhaust on the drag of a boattail body with various jet sizes from Mach number 0.87 to 1.50*, 1955 | [NTRS 19930088786](https://ntrs.nasa.gov/citations/19930088786) |
+| [NACA-RM-L56A16](reports/NACA-RM-L56A16_Judd-Falanga_1956_propulsive-jet-area-rule.pdf) | Judd and Falanga, *Flight investigation of the effect of a propulsive jet positioned according to the transonic area rule on the drag coefficients of a single-engine delta-wing configuration at Mach numbers from 0.83 to 1.36*, 1956 | [NTRS 19930089355](https://ntrs.nasa.gov/citations/19930089355) |
+| [NACA-RM-A57I09](reports/NACA-RM-A57I09_Lee-Summers_1957_sting-interference-ogive-cylinder-boattail.pdf) | Lee and Summers, *Effects of sting-support interference on the drag of an ogive-cylinder body with and without a boattail at 0.6 to 1.4 Mach number*, 1957 | [NTRS 19930089881](https://ntrs.nasa.gov/citations/19930089881) |
+| [NACA-RM-L58A27](reports/NACA-RM-L58A27_Nelson-Scott_1958_jet-base-drag-extended-nozzles.pdf) | Nelson and Scott, *Jet effects on the base drag of a cylindrical afterbody with extended nozzles*, 1958 | [NTRS 19930090053](https://ntrs.nasa.gov/citations/19930090053) |
+| [NACA-RM-E54D02](reports/NACA-RM-E54D02_Vargo-Englert_1954_nozzle-contour-parabolic-afterbodies.pdf) | Vargo and Englert, *Effect of nozzle contour on drag of parabolic afterbodies*, 1954 | [NTRS 19930088383](https://ntrs.nasa.gov/citations/19930088383) |
+| [NACA-RM-E54L14](reports/NACA-RM-E54L14_Baughman_1955_multijet-base-pressure-M1.9.pdf) | Baughman, *Wind-tunnel investigation at Mach 1.9 of multijet-missile base pressures*, 1955 | [NTRS 19930088555](https://ntrs.nasa.gov/citations/19930088555) |
+| [NASA-TM-X-1960](reports/NASA-TM-X-1960_Compton-Runckel_1970_jet-effects-boattail-axial-force.pdf) | Compton and Runckel, *Jet effects on the boattail axial force of conical afterbodies at subsonic and transonic speeds*, 1970 | [NTRS 19700013329](https://ntrs.nasa.gov/citations/19700013329) |
 
 ## Missile DATCOM and the Army handbook
 
@@ -58,3 +85,19 @@ Those are cited in the app's REFERENCES.md.
 | [NASA-TM-X-653](reports/NASA-TM-X-653_Jorgensen_1962_flares-vs-fins.pdf) | Jorgensen, Spahr and Hill, *Comparison of the effectiveness of flares with that of fins for stabilizing low-fineness-ratio bodies at Mach numbers from 0.6 to 5.8*, 1962 | [NTRS 19720065133](https://ntrs.nasa.gov/citations/19720065133) |
 | [NASA-TM-X-677](reports/NASA-TM-X-677_Pierpont_1962_two-stage-fin-interference-transonic.pdf) | Pierpont, *Preliminary investigation of interference effects of multicoplanar fins on a two-stage rocket launch vehicle with winged spacecraft at transonic speeds*, 1962 | [NTRS 19660024055](https://ntrs.nasa.gov/citations/19660024055) |
 | [NASA-TM-2005-213541](reports/NASA-TM-2005-213541_Allen_2005_strakes-tail-fins-M0.6-4.63.pdf) | Allen, *Aerodynamics of an axisymmetric missile concept having cruciform strakes and in-line tail fins from Mach 0.60 to 4.63*, 2005 (digital data: [NTRS 20050165156](https://ntrs.nasa.gov/citations/20050165156)) | [NTRS 20050160470](https://ntrs.nasa.gov/citations/20050160470) |
+| [NACA-TN-3697](reports/NACA-TN-3697_Pittel_1956_taper-swept-wings-zero-lift-drag.pdf) | Pittel, *Flight tests at supersonic speeds to determine the effect of taper on the zero-lift drag of sweptback low-aspect-ratio wings*, 1956 | [NTRS 19930084447](https://ntrs.nasa.gov/citations/19930084447) |
+| [NACA-RM-L50I08a](reports/NACA-RM-L50I08a_Hart_1950_nose-bluntness-fin-stabilized-bodies.pdf) | Hart, *Flight investigation at Mach numbers from 0.8 to 1.5 to determine the effects of nose bluntness on the total drag of two fin-stabilized bodies of revolution*, 1950 | [NTRS 19930086389](https://ntrs.nasa.gov/citations/19930086389) |
+| [NACA-RM-L50E19a](reports/NACA-RM-L50E19a_Morrow-Katz_1950_blunt-trailing-edge-diamond-circular-arc-airfoils.pdf) | Morrow and Katz, *Flight investigation at Mach numbers from 0.6 to 1.7 to determine drag and base pressures on a blunt-trailing-edge airfoil and drag of diamond and circular-arc airfoils at zero lift*, 1950 | [NTRS 19930086166](https://ntrs.nasa.gov/citations/19930086166) |
+| [NACA-RM-L53C31](reports/NACA-RM-L53C31_Kurbjun-Thompson_1953_wing-body-interference-free-fall.pdf) | Kurbjun and Thompson, *Free-fall measurements of the effects of wing-body interference on the transonic drag characteristics of swept-wing-slender-body configurations*, 1953 | [NTRS 19930087730](https://ntrs.nasa.gov/citations/19930087730) |
+| [NACA-RM-L55H02](reports/NACA-RM-L55H02_Hoffman_1955_RM-10-power-on-power-off-drag.pdf) | Hoffman, *Free-flight tests to determine the power-on and power-off pressure distribution and drag of the NACA RM-10 research vehicle at large Reynolds numbers between Mach numbers 0.8 and 3.0*, 1955 | [NTRS 19930088951](https://ntrs.nasa.gov/citations/19930088951) |
+| [NACA-RM-L54I03](reports/NACA-RM-L54I03_Macauley-Feller_1954_RM-10-hypersonic-tunnel.pdf) | Macauley and Feller, *An investigation of the characteristics of the NACA RM-10 (with and without fins) in the Langley 11-inch hypersonic tunnel at a Mach number of 6.9*, 1954 | [NTRS 19930090335](https://ntrs.nasa.gov/citations/19930090335) |
+| [NASA-TM-X-1684](reports/NASA-TM-X-1684_Jernell_1968_Tomahawk-M2.3-4.63.pdf) | Jernell, *Aerodynamic characteristics of 0.25-scale model of Tomahawk launch vehicle at Mach numbers from 2.30 to 4.63*, 1968 (figure scans reduced to 200 dpi grayscale to keep the file under GitHub's 100 MB limit) | [NTRS 19690001401](https://ntrs.nasa.gov/citations/19690001401) |
+| [NASA-TM-X-1771](reports/NASA-TM-X-1771_Jernell_1969_Cajun-antenna-effects-M2.3-4.63.pdf) | Jernell, *Antenna effects on the aerodynamic characteristics of a 0.410-scale model of the Cajun rocket at Mach numbers from 2.30 to 4.63*, 1969 | [NTRS 19690011744](https://ntrs.nasa.gov/citations/19690011744) |
+| [NASA-TN-D-2009](reports/NASA-TN-D-2009_Baber-Booth-Lanford_1963_smoke-trail-vehicle.pdf) | Baber, Booth, Lanford and Perry, *Development of a smoke-trail vehicle for application to windshear measurements up to 80,000 feet*, 1963 | [NTRS 19630013801](https://ntrs.nasa.gov/citations/19630013801) |
+
+## Sounding rocket programs
+
+| File | Report | Source |
+| --- | --- | --- |
+| [NASA-TM-X-55123](reports/NASA-TM-X-55123_Pressly_1965_sounding-rockets.pdf) | Pressly, *Sounding rockets*, 1965 | [NTRS 19650006344](https://ntrs.nasa.gov/citations/19650006344) |
+| [NASA-TM-X-55282](reports/NASA-TM-X-55282_Hawks_1965_Nike-Cajun-Nike-Apache-rolling-motion.pdf) | Hawks, *A theoretical investigation of the rolling motion of the Nike Cajun and Nike Apache rocket vehicles*, 1965 | [NTRS 19650022971](https://ntrs.nasa.gov/citations/19650022971) |
