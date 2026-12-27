@@ -22,7 +22,7 @@ was added:
 Works of the U.S. government are not subject to copyright in the United States. Anything whose public release could
 not be confirmed from the document itself or its official source is left out, as are copyrighted sources
 (Hoerner's *Fluid-Dynamic Drag*, papers by Box, Bishop and Hunt, articles in *High Power Rocketry*, and others).
-So are reports by other governments (the UK Aeronautical Research Council's R&M 3465 and CP 921, a National
+So are reports by other governments (the UK Aeronautical Research Council's R&M 3427, R&M 3465 and CP 921, a National
 Research Council of Canada launch report) and NACA RM L56K22, whose NTRS record could not be found. Those are cited
 in the app's REFERENCES.md.
 
@@ -48,6 +48,16 @@ in the app's REFERENCES.md.
 | [NASA-TN-D-3579](reports/NASA-TN-D-3579_Braslow-Hicks-Harris_1966_grit-transition-trips.pdf) | Braslow, Hicks and Harris, *Use of grit-type boundary-layer-transition trips on wind-tunnel models*, 1966 | [NTRS 19660026829](https://ntrs.nasa.gov/citations/19660026829) |
 | [NASA-TN-D-7369](reports/NASA-TN-D-7369_Stallings-Lamb-Howell_1973_cylinders-in-laminar-boundary-layer.pdf) | Stallings, Lamb and Howell, *Drag characteristics of circular cylinders in a laminar boundary layer at supersonic free-stream velocities*, 1973 | [NTRS 19740003973](https://ntrs.nasa.gov/citations/19740003973) |
 | [NASA-CR-145924](reports/NASA-CR-145924_Polak-Werle_1975_supersonic-flow-over-protuberances.pdf) | Polak and Werle, *Numerical study of supersonic turbulent flow over small protuberances*, 1975 | [NTRS 19760006955](https://ntrs.nasa.gov/citations/19760006955) |
+| [NASA-TM-2001-209983](reports/NASA-TM-2001-209983_Barrowman_1967_slender-finned-vehicles.pdf) | Barrowman, *The practical calculation of the aerodynamic characteristics of slender finned vehicles*, 1967 thesis, issued by NASA in 2001 | [NTRS 20010047838](https://ntrs.nasa.gov/citations/20010047838) |
+| [NACA-R-1284](reports/NACA-R-1284_Jones_1956_wing-body-drag-supersonic.pdf) | Jones, *Theory of wing-body drag at supersonic speeds*, 1956 | [NTRS 19930092281](https://ntrs.nasa.gov/citations/19930092281) |
+| [NACA-TN-2960](reports/NACA-TN-2960_Gowen-Perkins_1953_circular-cylinder-drag.pdf) | Gowen and Perkins, *Drag of circular cylinders for a wide range of Reynolds numbers and Mach numbers*, 1953 | [NTRS 19930084018](https://ntrs.nasa.gov/citations/19930084018) |
+| [NASA-CR-149372](reports/NASA-CR-149372_Macha_1976_circular-straked-cylinders-transonic-crossflow.pdf) | Macha, *A wind tunnel investigation of circular and straked cylinders in transonic cross flow*, 1976 | [NTRS 19770008057](https://ntrs.nasa.gov/citations/19770008057) |
+| [NACA-RM-A55H31](reports/NACA-RM-A55H31_Goodwin-Creager-Winkler_1956_yawed-cylinder-supersonic.pdf) | Goodwin, Creager and Winkler, *Investigation of local heat-transfer and pressure drag characteristics of a yawed circular cylinder at supersonic speeds*, 1956 | [NTRS 19930088843](https://ntrs.nasa.gov/citations/19930088843) |
+| [NACA-RM-L54A14](reports/NACA-RM-L54A14_Penland_1954_circular-cylinder-M6.86.pdf) | Penland, *Aerodynamic characteristics of a circular cylinder at Mach number 6.86 and angles of attack up to 90°*, 1954 | [NTRS 19930093717](https://ntrs.nasa.gov/citations/19930093717) |
+| [NACA-RM-L56E09](reports/NACA-RM-L56E09_Beckwith-Gallagher_1956_yawed-cylinder-transition.pdf) | Beckwith and Gallagher, *Experimental investigation of the effect of boundary-layer transition on the average heat transfer to a yawed cylinder in supersonic flow*, 1956 | [NTRS 19930089430](https://ntrs.nasa.gov/citations/19930089430) |
+| [NASA-TM-X-27](reports/NASA-TM-X-27_Holdaway-Lazzeroni-Hatfield_1959_blunted-leading-edges-wave-drag.pdf) | Holdaway, Lazzeroni and Hatfield, *Effects of outboard thickened and blunted leading edges on the wave drag of a 45 degree swept-wing and body combination*, 1959 | [NTRS 19980223578](https://ntrs.nasa.gov/citations/19980223578) |
+| [NASA-TN-D-6637](reports/NASA-TN-D-6637_Prust-Helon_1972_trailing-edge-geometry-turbine-stator.pdf) | Prust and Helon, *Effect of trailing edge geometry and thickness on the performance of certain turbine stator blading*, 1972 | [NTRS 19720007336](https://ntrs.nasa.gov/citations/19720007336) |
+| [NASA-CR-102269](reports/NASA-CR-102269_Robertson_1969_protuberance-pressure-environments-transonic.pdf) | Robertson (Wyle Laboratories WR 69-3), *Characteristics of the static and fluctuating pressure environments induced by three-dimensional protuberances at transonic Mach numbers*, 1969 | [NTRS 19690030742](https://ntrs.nasa.gov/citations/19690030742) |
 
 ## Base pressure, boattails and exhaust jets
 
@@ -126,6 +136,8 @@ in the app's REFERENCES.md.
 | [NASA-TM-X-1684](reports/NASA-TM-X-1684_Jernell_1968_Tomahawk-M2.3-4.63.pdf) | Jernell, *Aerodynamic characteristics of 0.25-scale model of Tomahawk launch vehicle at Mach numbers from 2.30 to 4.63*, 1968 (figure scans reduced to 200 dpi grayscale to keep the file under GitHub's 100 MB limit) | [NTRS 19690001401](https://ntrs.nasa.gov/citations/19690001401) |
 | [NASA-TM-X-1771](reports/NASA-TM-X-1771_Jernell_1969_Cajun-antenna-effects-M2.3-4.63.pdf) | Jernell, *Antenna effects on the aerodynamic characteristics of a 0.410-scale model of the Cajun rocket at Mach numbers from 2.30 to 4.63*, 1969 | [NTRS 19690011744](https://ntrs.nasa.gov/citations/19690011744) |
 | [NASA-TN-D-2009](reports/NASA-TN-D-2009_Baber-Booth-Lanford_1963_smoke-trail-vehicle.pdf) | Baber, Booth, Lanford and Perry, *Development of a smoke-trail vehicle for application to windshear measurements up to 80,000 feet*, 1963 | [NTRS 19630013801](https://ntrs.nasa.gov/citations/19630013801) |
+| [NACA-RM-L54I21](reports/NACA-RM-L54I21_Hopko_1954_surface-roughness-elements-supersonic-drag.pdf) | Hopko, *The effect of some surface roughness elements on the drag of a body of revolution at supersonic speeds*, 1954 | [NTRS 19930090504](https://ntrs.nasa.gov/citations/19930090504) |
+| [NACA-RM-L52F23](reports/NACA-RM-L52F23_Piland_1952_nose-shapes-infrared-seeking-zero-lift-drag.pdf) | Piland, *Preliminary free-flight investigation of the zero-lift drag penalties of several missile nose shapes for infrared seeking devices*, 1952 | [NTRS 19930090417](https://ntrs.nasa.gov/citations/19930090417) |
 
 ## Sounding rocket programs
 
